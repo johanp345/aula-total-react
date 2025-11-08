@@ -1,0 +1,29 @@
+@tailwind base
+@tailwind components
+@tailwind utilities
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap')
+
+:root
+  @apply text-gray-600 font-openSans #{!important}
+  --background: #ffffff
+  --foreground: #171717
+
+@media (prefers-color-scheme: dark)
+  :root
+    --background: #0a0a0a
+    --foreground: #ededed
+
+.at-sub-titles
+  @apply font-normal text-lg font-oswald
+
+.full-width-calendar
+  @apply w-full block border-0 #{!important}
+  .react-datepicker__month-container
+    @apply float-none
+    .react-datepicker__header
+      @apply bg-white
+    .react-datepicker__week, .react-datepicker__day-names
+      @apply grid grid-cols-7 text-center
+      .react-datepicker__day-name, .react-datepicker__day, .react-datepicker__time-name
+        @apply w-full

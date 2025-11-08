@@ -11,6 +11,12 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        "blue-primary":"#5964AC",
+        "blue-secondary":"#3CBFF0",
+      },
+      fontFamily: {
+        oswald: ["Oswald", "serif"],
+        openSans:["Open Sans","serif"]
       },
     },
   },
